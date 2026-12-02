@@ -14,9 +14,5 @@
 
 .elisefirma ttl2{display:flex;align-items:flex-end;justify-content:center;position:relative;order:1;width:200px;height:60px;margin-bottom:5px;font-family:'Ballet', cursive;font-size:30px;line-height:40px;color:#948f8f;text-align:center;text-shadow:1px -.1px 1px var(--aristocracia, #3E5A8C);z-index:5;opacity:0;transition: all ease-in-out 1s;}
 
-.elisefirma .texture{width: 260px;height: 255px;background-image: url(https://i.pinimg.com/736x/d4/a5/3e/d4a53ee989640ca0e070c55b69767188.jpg);position: absolute;mix-blend-mode: screen;background-size: cover;opacity: 0;z-index:1;filter: brightness(0.2);transition: all ease-in-out 1s;}
-
-.elisefirma:hover .texture{opacity:1;transition: all ease-in-out 1.8s;transition-delay:1s;}
-
 .elisefirma:hover ttl1,
 .elisefirma:hover ttl2{opacity:1;transition-delay:1s;}
