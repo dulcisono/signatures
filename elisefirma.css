@@ -1,7 +1,4 @@
-:root{
-  --aristocracia: #B5788F;
-  --burgueses: #A38A6C;
-}
+:root{--aristocracia: #B5788F;--burgueses: #A38A6C;}
 
 .elisefirma, .elisefirma *{box-sizing:border-box;}
 
