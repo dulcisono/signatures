@@ -29,10 +29,6 @@ transition: 1s ease;z-index:0;object-fit: cover;}
 
 .anniefirma:hover img{transition: 2s ease; filter: brightness(0.6) contrast(1.1);}
 
-.anniefirma .texture{width: 280px;height: 190px;background-image: url(https://i.pinimg.com/originals/61/a1/6a/61a16aa3cf19e6ff80d6fb170e8bbaac.gif);position: absolute;mix-blend-mode: screen;background-size: cover;opacity: 0;z-index:1;filter: brightness(0.3);transition: all ease-in-out 1s;}
-
-.anniefirma:hover .texture{opacity:1;transition: all ease-in-out 1.8s;transition-delay:1s;}
-
 .anniefirma ttl1{display:block;position:absolute;z-index:5;width:100px;font-family:'Roman Caps', serif;font-size:12px;line-height:12px;top:55%;right:87%;color:#948f8f;text-align:center;transform:translateX(80%);opacity:0;transition: all ease-in-out 1s;}
 
 .anniefirma:hover ttl1,
