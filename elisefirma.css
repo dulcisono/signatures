@@ -2,9 +2,9 @@
 
 .elisefirma, .elisefirma *{box-sizing:border-box;}
 
-.elisefirma{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:225px;height:225px;margin:30px auto;outline:1px dotted var(--burgueses);outline-offset:15px;overflow:hidden;border-radius:50%;transition:1.5s ease;}
+.elisefirma{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:225px;height:225px;margin:30px auto;outline:1px dotted var(--aristocracia);outline-offset:15px;overflow:hidden;border-radius:50%;transition:1.5s ease;}
 
-.eliseimg{position:absolute;top:0;left:0;width:225px;height:225px;overflow:hidden;border:1.5px solid var(--burgueses);border-radius:50%;}
+.eliseimg{position:absolute;top:0;left:0;width:225px;height:225px;overflow:hidden;border:1.5px solid var(--aristocracia);border-radius:50%;}
 
 .eliseimg img{display:block;object-fit:cover;width:100%;height:100%;max-width:none;transform-origin:center center;transform:translateZ(0) scale(1) rotate(0.001deg);will-change:transform;backface-visibility:hidden;transition:transform 2s ease, filter 2s ease;}
 
@@ -12,7 +12,21 @@
 
 .elisefirma ttl1{display:block;position:relative;order:2;z-index:5;width:100px;height:60px;font-family:'Roman Caps', serif;font-size:12px;line-height:12px;color:#948f8f;text-align:center;opacity:0;transition: all ease-in-out 1s;}
 
-.elisefirma ttl2{display:flex;align-items:flex-end;justify-content:center;position:relative;order:1;width:200px;height:60px;margin-bottom:5px;font-family:'Ballet', cursive;font-size:30px;line-height:40px;color:#948f8f;text-align:center;text-shadow:1px -.1px 1px var(--aristocracia, #3E5A8C);z-index:5;opacity:0;transition: all ease-in-out 1s;}
+.elisefirma ttl2{display:flex;align-items:flex-end;justify-content:center;position:relative;order:1;width:200px;height:60px;margin-bottom:5px;font-family:'Ballet', cursive;font-size:30px;line-height:40px;color:#948f8f;text-align:center;text-shadow:1px -.1px 1px var(--aristocracia, #3E5A8C);z-index:5;opacity:0;transition: all ease-in-out 1s;animation: float 3s ease-in-out infinite;}
+
+@keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
 
 .elisefirma:hover ttl1,
 .elisefirma:hover ttl2{opacity:1;transition-delay:1s;}
